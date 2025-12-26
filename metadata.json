@@ -1,0 +1,5 @@
+{
+  "name": "Smart Car Reservation System",
+  "description": "A comprehensive car booking application featuring visual car selection, time slot management with an 8-hour limit, user dropdowns, and real-time statistics.",
+  "requestFramePermissions": []
+}
